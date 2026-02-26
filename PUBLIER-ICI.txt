@@ -1,0 +1,23 @@
+========================================
+  CASINO ROYAL CANADA - PUBLICATION
+========================================
+
+Dossier à publier (glisser-déposer sur Netlify) :
+
+  C:\Users\julien.monsieur\casino-landing
+
+Ce dossier contient tout le site :
+  - index.html
+  - css/styles.css
+  - script.js
+  - jeu-responsable.html, conditions.html, politique-confidentialite.html
+
+Étapes :
+1. Ouvre l'Explorateur de fichiers (Windows + E)
+2. Colle ce chemin dans la barre d'adresse : C:\Users\julien.monsieur\casino-landing
+3. Va sur https://app.netlify.com
+4. Glisse-dépose le dossier "casino-landing" sur la zone Netlify
+
+Le site sera en ligne avec les couleurs (or, vert, fond sombre).
+
+========================================
